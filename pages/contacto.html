@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Contacto</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="../index.html">ALPINA</a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li><a class="nav-link" href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 class="titulo-contacto text-secondary">Contactanos</h1>
+
+      <form
+        class="form-contacto"
+        action="https://formspree.io/f/mvzldepv"
+        method="POST"
+      >
+        <div class="grupo-input">
+          <label for="email">Email</label>
+          <input id="email" type="text" name="email" />
+        </div>
+        <div class="grupo-input">
+          <label for="mensaje">Mensaje</label>
+          <textarea name="message" id="mensaje"></textarea>
+        </div>
+
+        <button class="btn bg-secondary text-secondary" type="submit">
+          Send
+        </button>
+      </form>
+    </main>
+
+    <footer>
+      <p>ALPINA arg</p>
+      <nav>
+        <ul class="footer-list">
+          <li>
+            <img src="../img/whatsapp.png" alt="logo-whatsapp" />
+          </li>
+          <li>
+            <img src="../img/instagram.png" alt="logo-instagram" />
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
