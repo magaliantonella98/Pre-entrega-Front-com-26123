@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "nombre": "Termo Blanco 1,5L",
+    "precio": 30000,
+    "img": "img/termoblancoxl.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Termo Negro 1L",
+    "precio": 25000,
+    "img": "img/termonegro.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Termo Negro 1,5L",
+    "precio": 30000,
+    "img": "img/termonegroxl.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Termo Rosa 1L",
+    "precio": 25000,
+    "img": "img/termorosa.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Termo Rosa 1,5L",
+    "precio": 30000,
+    "img": "img/termorosaxl.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "Termo Verde 1L",
+    "precio": 25000,
+    "img": "img/termoverde.jpg"
+  },
+  {
+    "id": "7",
+    "nombre": "Termo Verde 1,5L",
+    "precio": 30000,
+    "img": "img/termoverdexl.jpg"
+  }
+]

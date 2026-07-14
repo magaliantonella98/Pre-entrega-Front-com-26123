@@ -42,12 +42,13 @@ h2 {
   border: none;
   font-weight: bold;
   padding: 1rem;
-  border-radius: 1rem;
+  border-radius: 0.5rem;
   margin: 3rem;
+  cursor: pointer;
 }
 header,
 footer {
-  background: #7996ac;
+  background: #416592;
   color: #f7f5ec;
   width: 100%;
   display: flex;
@@ -160,6 +161,28 @@ footer .footer-list {
   resize: vertical;
 }
 
+/*--------------------------------------------------------------------------------*/
+/*                                 CARRITO                                        */
+/*--------------------------------------------------------------------------------*/
+
+.mensaje-carrito-vacio {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 5rem;
+}
+.acciones-carrito {
+  margin-top: 2rem;
+}
+.btn-vaciar-carrito {
+  background-color: #a6b0b36a;
+}
+.btn-eliminar-carrito {
+  color: #d43a35;
+  background-color: transparent;
+  border: 0.1rem solid #af4b486b;
+  border-radius: 0.7rem;
+  cursor: pointer;
+}
 /*--------------------------------------------------------------------------------*/
 /*                             MEDIA QUERIES                                      */
 /*--------------------------------------------------------------------------------*/

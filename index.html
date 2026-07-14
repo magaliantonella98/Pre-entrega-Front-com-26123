@@ -18,8 +18,17 @@
 
       <nav class="header-nav">
         <ul>
-          <li><a class="nav-link" href="./index.html ">Inicio</a></li>
-          <li><a class="nav-link" href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a class="nav-link" href="./index.html ">Inicio</a>
+          </li>
+          <li>
+            <a class="nav-link" href="./pages/contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a href="./pages/carrito.html" class="nav-link carrito-icono">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -34,56 +43,7 @@
       </p>
 
       <section>
-        <div class="contenedor-tarjetas">
-          <article class="card text-secondary">
-            <img src="./img/termoblancoxl.jpg" alt="" />
-            <h3>Termo Blanco 1L</h3>
-            <p>$25000</p>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-
-          <article class="card text-secondary">
-            <img src="./img/termonegro.jpg" alt="" />
-            <h3>Termo Negro 1L</h3>
-            <p|>$25000</p|>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-
-          <article class="card text-secondary">
-            <img src="./img/termonegroxl.jpg" alt="" />
-            <h3>Termo Negro 1,5L</h3>
-            <p>$30000</p>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-
-          <article class="card text-secondary">
-            <img src="./img/termorosa.jpg" alt="" />
-            <h3>Termo Rosa</h3>
-            <p>$$25000</p>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-
-          <article class="card text-secondary">
-            <img src="./img/termorosaxl.jpg" alt="" />
-            <h3>Termo Rosa 1,5L</h3>
-            <p>$30000</p>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-
-          <article class="card text-secondary">
-            <img src="./img/termoverde.jpg" alt="" />
-            <h3>Termo Verde</h3>
-            <p>$25000</p>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-
-          <article class="card text-secondary">
-            <img src="./img/termoverdexl.jpg" alt="" />
-            <h3>Termo Verde 1,5L</h3>
-            <p>$30000</p>
-            <button class="btn bg-secondary">Agregar al carrito</button>
-          </article>
-        </div>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
       </section>
     </main>
 
@@ -100,5 +60,6 @@
         </ul>
       </nav>
     </footer>
+    <script type="module" src="./js/index.js"></script>
   </body>
 </html>
