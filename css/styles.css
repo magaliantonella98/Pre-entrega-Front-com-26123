@@ -10,7 +10,7 @@ html {
 body {
   font-family: Roboto, sans-serif;
   font-size: 1.6rem;
-  background: #f7f5ec;
+  background: #eaedf1;
   color: #222121;
   display: flex;
   flex-direction: column;
@@ -31,8 +31,9 @@ h1 {
   line-height: 1.15;
   margin: 3rem 0;
 }
-h2 {
-  font-size: 2.4rem;
+h2,
+h3 {
+  font-size: 2rem;
   font-weight: 700;
   line-height: 1.2;
   text-align: center;
@@ -176,12 +177,37 @@ footer .footer-list {
 .btn-vaciar-carrito {
   background-color: #a6b0b36a;
 }
-.btn-eliminar-carrito {
+.btn-eliminar-carrito,
+.btn-vaciar-carrito {
   color: #d43a35;
   background-color: transparent;
   border: 0.1rem solid #af4b486b;
   border-radius: 0.7rem;
   cursor: pointer;
+}
+.card-carrito {
+  background-color: #ffffff;
+  margin: 1rem;
+  border-radius: 2rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+  padding-bottom: 2rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.datos-carrito {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 3rem;
+}
+.datos-carrito p {
+  color: #416592;
+  font-weight: 800;
+}
+.card-carrito img {
+  width: 20rem;
 }
 /*--------------------------------------------------------------------------------*/
 /*                             MEDIA QUERIES                                      */

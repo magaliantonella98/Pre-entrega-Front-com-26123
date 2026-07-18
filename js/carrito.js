@@ -23,7 +23,10 @@ const renderizarCarrito = () => {
 
   carrito.forEach((producto, index) => {
     const tarjeta = document.createElement("article");
-    tarjeta.classList.add("card");
+    tarjeta.classList.add("card-carrito");
+
+    const datosTarjeta = document.createElement("div");
+    datosTarjeta.classList.add("datos-carrito");
 
     const img = document.createElement("img");
     img.src = `../${producto.img}`;
@@ -38,16 +41,18 @@ const renderizarCarrito = () => {
     const btnEliminar = document.createElement("button");
     btnEliminar.classList.add("btn");
     btnEliminar.classList.add("btn-eliminar-carrito");
-    btnEliminar.textContent = "🗑️ Eliminar";
+    btnEliminar.textContent = "Eliminar";
 
     btnEliminar.addEventListener("click", () => {
       eliminarProducto(index);
       renderizarCarrito();
     });
+
     tarjeta.appendChild(img);
-    tarjeta.appendChild(titulo);
-    tarjeta.appendChild(precio);
-    tarjeta.appendChild(btnEliminar);
+    datosTarjeta.appendChild(titulo);
+    datosTarjeta.appendChild(precio);
+    datosTarjeta.appendChild(btnEliminar);
+    tarjeta.appendChild(datosTarjeta);
 
     contenedor.appendChild(tarjeta);
   });
