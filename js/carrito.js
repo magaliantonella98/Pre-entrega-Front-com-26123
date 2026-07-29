@@ -36,7 +36,7 @@ const renderizarCarrito = () => {
     titulo.textContent = producto.nombre;
 
     const precio = document.createElement("p");
-    precio.textContent = `$${producto.precio}`;
+    precio.textContent = `$ ${producto.precio.toLocaleString("es-AR")}`;
 
     const btnEliminar = document.createElement("button");
     btnEliminar.classList.add("btn");

@@ -15,14 +15,17 @@ const renderizarProductos = () => {
         img.src = `./${producto.img}`;
         img.alt = producto.nombre;
 
+        const datosTarjeta = document.createElement("div");
+        datosTarjeta.classList.add("datos-tarjeta", "text-secondary");
+
         const titulo = document.createElement("h3");
         titulo.textContent = producto.nombre;
 
         const precio = document.createElement("p");
-        precio.textContent = `$${producto.precio}`;
+        precio.textContent = `$ ${producto.precio.toLocaleString("es-AR")}`;
 
         const boton = document.createElement("button");
-        boton.classList.add("btn", "bg-secondary");
+        boton.classList.add("btn", "btn-card");
         boton.textContent = "Agregar al carrito";
 
         boton.addEventListener("click", () => {
@@ -30,9 +33,10 @@ const renderizarProductos = () => {
         });
 
         tarjeta.appendChild(img);
-        tarjeta.appendChild(titulo);
-        tarjeta.appendChild(precio);
-        tarjeta.appendChild(boton);
+        datosTarjeta.appendChild(titulo);
+        datosTarjeta.appendChild(precio);
+        datosTarjeta.appendChild(boton);
+        tarjeta.appendChild(datosTarjeta);
 
         contenedor.appendChild(tarjeta);
       });

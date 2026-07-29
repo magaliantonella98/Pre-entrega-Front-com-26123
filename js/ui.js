@@ -7,5 +7,11 @@ export const actualizarContador = (carrito) => {
 };
 
 export const mostrarMensaje = (texto) => {
-  alert(texto);
+  Swal.fire({
+    position: "bottom-end",
+    icon: "success",
+    title: "Producto Agregado",
+    showConfirmButton: false,
+    timer: 1000,
+  });
 };

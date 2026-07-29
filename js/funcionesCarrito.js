@@ -21,11 +21,9 @@ export const eliminarProducto = (indice) => {
   carrito.splice(indice, 1);
   guardarCarrito(carrito);
   actualizarContador(carrito);
-  mostrarMensaje("Producto eliminado ✅");
 };
 
 export const vaciarCarrito = () => {
   vaciarCarritoStorage();
   actualizarContador([]);
-  mostrarMensaje("Carrito vacio");
 };
